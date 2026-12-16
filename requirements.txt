@@ -1,0 +1,6 @@
+torch
+numpy
+opacus
+mpi4py
+matplotlib
+python-docx
